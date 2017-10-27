@@ -1,13 +1,13 @@
 # **Zadania domowe**
 Zadania domowe będą pojawiały się w zakładce "Projects" na GitHubie. Proszę o przesłanie ich w miarę możliwości do kolejnych zajęci na adres e-mail krzysztof.marchewkaa@gmail.com
-# **Źródła do których warto zajrzeć:**
+## **Źródła do których warto zajrzeć:**
 - cplusplus.com
 - W zakładce http://www.cplusplus.com/reference/ znajdują sie opisy bibliotek dostępnych w C++ systemowo.
 - cppreference.com
 - Jerzy Grebąszcz "Symfonia C++ standard cz. 1"
 
 
-# **najważniejsze biblioteki w C++ (STL)**
+## **najważniejsze biblioteki w C++ (STL)**
 - iostream - podstawowa biblioteka zawierająca zbiór wszystkich podstawowych komend takich jak "cout" (console output), "cin" etc.;
 - cmath / math.h - znajduja się tam podstawowe funkcje matematyczne (sin, tan, sqrt, pow) 
 - cstdlib - na poziomie maturalnym przydatna głównie do funkcji losowania "rand" oraz inicjalizacji losowych liczb "srand"
