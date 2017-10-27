@@ -1,3 +1,5 @@
+# **Zadania domowe**
+Zadania domowe będą pojawiały się w zakładce "Projects" na GitHubie. Proszę o przesłanie ich w miarę możliwości do kolejnych zajęci na adres e-mail Krzysztof.marchewkaa@gmail.com
 # **Źródła do których warto zajrzeć:**
 - cplusplus.com
 - W zakładce http://www.cplusplus.com/reference/ znajdują sie opisy bibliotek dostępnych w C++ systemowo.
